@@ -17,3 +17,8 @@ def test_label_parts():
 def test_lettered_labels_unresolved():
     assert match(["Aronow 2015a", "Aronow 2015b"], [{"text": REF}]) == {"Aronow 2015a": [], "Aronow 2015b": []}
     assert match(["Aronow 2015"], [{"text": REF}]) == {"Aronow 2015": [0]}
+
+
+def test_spaced_initials_and_space_before_comma():
+    assert ref_parts("Byrd J C, Ruppert AS. CLL. Blood 2018;1:2.") == ("byrd", 2018)
+    assert ref_parts("Jibaja-Weiss M , Volk R . Education. Patient Educ Couns 2011;1:2.") == ("jibajaweiss", 2011)

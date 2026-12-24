@@ -15,7 +15,7 @@ def label_parts(label):
 def ref_parts(text):
     """(first author's surname, publication year); None where not readable."""
     first = re.split(r"[,.]", text, maxsplit=1)[0]
-    surname = norm(re.sub(r"\s+[A-Z][A-Z\-]{0,4}$", "", first))
+    surname = norm(re.sub(r"(\s+[A-Z][A-Z\-]{0,4})+$", "", first.strip()))
     years = re.findall(r"\b((?:19|20)\d\d)(?=(?:\s+[A-Z][a-z]{2}[^;:.]{0,12})?\s*[;:(])", text)
     if not years:
         years = re.findall(r"\b((?:19|20)\d\d)\b", text)
