@@ -1,0 +1,5 @@
+data/
+results/private/
+PROGRESS.md
+__pycache__/
+*.rda

@@ -1,0 +1,25 @@
+# Search and screening in meta-analysis: a 13-study series
+
+Working hypothesis, which each study can reject: searching PubMed and ClinicalTrials.gov and reading more
+full text gives the same conclusions as a conventional review with less human work.
+
+No study here is finished or peer reviewed. Status of each protocol:
+
+| # | Question | Protocol status |
+|---|---|---|
+| 1 | Can published search strategies be rerun? | retrospective (results seen) |
+| 2 | Are included studies findable in PubMed or ClinicalTrials.gov? | **frozen v1** |
+| 3 | Do conclusions change without the other studies? | **frozen v1** |
+| 4 | What are the studies found only elsewhere? | outline |
+| 5 | What does title/abstract screening discard? | outline |
+| 6 | Is the outcome reported in the abstract? | **thresholds frozen**; procedure to be added |
+| 7 | AI full-text screening against dual abstract screening | outline |
+| 8 | How accurate are included-study answer keys? | outline |
+| 9 | Do registry-only results change meta-analyses? | outline |
+| 10 | Can registrations and publications be linked? | **frozen v1** |
+| 11 | Can earlier meta-analyses replace update searching? | retrospective (results seen) |
+| 12 | Narrow search plus full text against conventional | **thresholds frozen**; procedure to be added |
+| 13 | What should replace current guidance? | written after 1-12 |
+
+Changes after freezing go in `protocols/AMENDMENTS.md`, dated, with the reason and whether results had been seen.
+Review data are not redistributed here.
