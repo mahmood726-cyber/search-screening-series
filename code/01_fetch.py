@@ -1,5 +1,5 @@
 """Fetch each review's PubMed record and keep study labels and reference lists (protocols/00-series.md)."""
-import glob, json, os, re, time, urllib.parse, urllib.request
+import glob, http.client, json, os, re, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 import pyreadr
 
@@ -16,7 +16,7 @@ def post(url, **params):
     for wait in (2, 10, 30, None):
         try:
             return urllib.request.urlopen(url, body, timeout=180).read()
-        except OSError:
+        except (OSError, http.client.HTTPException):
             if wait is None:
                 raise
             time.sleep(wait)
@@ -34,10 +34,20 @@ for path in sorted(glob.glob("../Pairwise70/data/*.rda")):
                                "labels": sorted(set(d["Study"].dropna().astype(str)))}
 print("reviews", len(reviews))
 
-cds = list(reviews)
-pmids = {}
-for i in range(0, len(cds), 100):
-    term = " OR ".join(f'"{reviews[c]["doi"]}"[doi]' for c in cds[i:i + 100])
+def save():
+    with open("data/reviews.tmp", "w", encoding="utf-8") as f:
+        json.dump(reviews, f)
+    os.replace("data/reviews.tmp", "data/reviews.json")
+
+
+if os.path.exists("data/reviews.json"):  # resume
+    for cd, old in json.load(open("data/reviews.json", encoding="utf-8")).items():
+        if "refs" in old and cd in reviews and reviews[cd]["doi"] == old["doi"]:
+            reviews[cd].update(refs=old["refs"], title=old["title"])
+cds = [c for c in reviews if "refs" not in reviews[c]]
+print("to fetch", len(cds), flush=True)
+for i in range(0, len(cds), 40):
+    term = " OR ".join(f'"{reviews[c]["doi"]}"[doi]' for c in cds[i:i + 40])
     found = json.loads(post(E + "esearch.fcgi", db="pubmed", term=term, retmax=500, retmode="json"))
     ids = found["esearchresult"]["idlist"]
     time.sleep(0.5)
@@ -46,7 +56,7 @@ for i in range(0, len(cds), 100):
     root = ET.fromstring(post(E + "efetch.fcgi", db="pubmed", id=",".join(ids), retmode="xml"))
     for art in root.findall("PubmedArticle"):
         doi = next((a.text for a in art.findall("PubmedData/ArticleIdList/ArticleId") if a.get("IdType") == "doi"), "")
-        for cd in cds[i:i + 100]:
+        for cd in cds[i:i + 40]:
             if reviews[cd]["doi"].lower() == (doi or "").lower():
                 refs = []
                 for r in art.findall("PubmedData/ReferenceList//Reference"):
@@ -56,5 +66,6 @@ for i in range(0, len(cds), 100):
                 reviews[cd]["refs"] = refs
                 reviews[cd]["title"] = "".join(art.find("MedlineCitation/Article/ArticleTitle").itertext())
     time.sleep(0.5)
-    print(i + 100, sum("refs" in r for r in reviews.values()), flush=True)
-json.dump(reviews, open("data/reviews.json", "w", encoding="utf-8"))
+    save()
+    print(i + 40, sum("refs" in r for r in reviews.values()), flush=True)
+save()

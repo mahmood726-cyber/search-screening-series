@@ -1,0 +1,11 @@
+{
+ "reviews_fetched": 591,
+ "reviews_with_references": 590,
+ "study_labels": 12623,
+ "resolved": 10468,
+ "resolved_share": 0.8293,
+ "labels_without_surname_year": 254,
+ "median_review_resolved_share": 0.9375,
+ "reviews_fully_resolved": 240,
+ "reviews_under_half_resolved": 47
+}
