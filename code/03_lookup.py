@@ -26,17 +26,28 @@ def title_of(citation):
     return parts[1].rstrip(".") if len(parts) > 1 else ""
 
 
-def find(title, year):
+STOP = set("a an and are as at be by for from in into is it its of on or that the their this to was were with versus vs".split())
+
+
+def queries(title):
     words = re.sub(r"[^\w\s-]", " ", title)
-    ids = get("esearch.fcgi", db="pubmed", term=f"{words}[Title]", retmax=10)["esearchresult"].get("idlist", [])
-    if not ids:
-        return None
-    res = get("esummary.fcgi", db="pubmed", id=",".join(ids))["result"]
-    for i in ids:
-        r = res.get(i, {})
-        found = re.match(r"\d{4}", r.get("pubdate", ""))
-        if norm(html.unescape(r.get("title", ""))) == norm(title) and found and abs(int(found[0]) - year) <= 1:
-            return i
+    yield f"{words}[Title]"
+    terms = [w.strip("-") for w in words.split() if len(w.strip("-")) > 2 and w.lower() not in STOP]
+    if terms:  # any word order; acceptance still needs the same normalised title
+        yield " AND ".join(f"{w}[Title]" for w in terms[:15])
+
+
+def find(title, year):
+    for term in queries(title):
+        ids = get("esearch.fcgi", db="pubmed", term=term, retmax=20)["esearchresult"].get("idlist", [])
+        if not ids:
+            continue
+        res = get("esummary.fcgi", db="pubmed", id=",".join(ids))["result"]
+        for i in ids:
+            r = res.get(i, {})
+            found = re.match(r"\d{4}", r.get("pubdate", ""))
+            if norm(html.unescape(r.get("title", ""))) == norm(title) and found and abs(int(found[0]) - year) <= 1:
+                return i
     return None
 
 

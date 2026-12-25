@@ -13,3 +13,13 @@
 - Studies 2 and 3, rule change: a study label that is itself an NCT number resolves to that registration.
   Such studies count as present if the registration is in the snapshot. This can only favour the narrow search,
   so results will be reported both with and without it.
+
+## 2026-12-25, before any coverage or pooled result
+- Title search (study 2): a positive control (100 records with known PubMed IDs) showed the phrase search recovered 73.
+  A fallback requiring the title words in any order was added; the acceptance rule (same normalised title, year within 1)
+  is unchanged. On a fresh sample it recovered 168 of 199 (84%). Some studies in PubMed will still be called absent,
+  which works against the narrow search. Lookups ran on 25 December (a US holiday), partly outside NCBI's stated
+  off-peak hours, at about 3 requests per second.
+- Cardiology subgroup: fixed by keyword match on review titles (the pattern is CARDIO in code/presence.py):
+  heart, cardi, coronary, myocardial, angina, hypertens, blood pressure, stroke, atrial, arrhythm, vascular, arter,
+  aneurysm, thrombo, embol, lipid, cholesterol, statin.
