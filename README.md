@@ -12,7 +12,7 @@ No study here is finished or peer reviewed. Status of each protocol:
 | 3 | Do conclusions change without the other studies? | frozen v1; unchecked draft in papers/ |
 | 4 | What are the studies found only elsewhere? | outline |
 | 5 | What does title/abstract screening discard? | outline |
-| 6 | Is the outcome reported in the abstract? | **thresholds frozen**; procedure to be added |
+| 6 | Is the outcome reported in the abstract? | frozen; unchecked draft in papers/ |
 | 7 | AI full-text screening against dual abstract screening | outline |
 | 8 | How accurate are included-study answer keys? | outline |
 | 9 | Do registry-only results change meta-analyses? | outline |

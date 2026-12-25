@@ -1,0 +1,73 @@
+{
+ "sampled": 600,
+ "judgeable": 571,
+ "primary_no_result_both": {
+  "n": 571,
+  "events": 199,
+  "reviews": 260,
+  "share": 0.3485,
+  "ci95": [
+   0.3064,
+   0.3891
+  ]
+ },
+ "no_result_either": {
+  "n": 571,
+  "events": 214,
+  "reviews": 260,
+  "share": 0.3748,
+  "ci95": [
+   0.3333,
+   0.4183
+  ]
+ },
+ "reader_A": {
+  "n": 572,
+  "events": 202,
+  "reviews": 260,
+  "share": 0.3531,
+  "ci95": [
+   0.3114,
+   0.3966
+  ]
+ },
+ "reader_B": {
+  "n": 572,
+  "events": 211,
+  "reviews": 260,
+  "share": 0.3689,
+  "ci95": [
+   0.3273,
+   0.4107
+  ]
+ },
+ "no_numbers_both": {
+  "n": 571,
+  "events": 361,
+  "reviews": 260,
+  "share": 0.6322,
+  "ci95": [
+   0.5869,
+   0.6793
+  ]
+ },
+ "kappa_result_vs_none": 0.943,
+ "agreement_five_codes": 0.957,
+ "codes": {
+  "A": {
+   "N": 203,
+   "D": 167,
+   "M": 22,
+   "A": 180,
+   "U": 28
+  },
+  "B": {
+   "N": 203,
+   "D": 158,
+   "M": 24,
+   "A": 187,
+   "U": 28
+  }
+ },
+ "criterion_lower_bound_above_0.20": true
+}
