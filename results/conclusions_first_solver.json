@@ -1,0 +1,100 @@
+{
+ "eligibility": {
+  "analyses": 21048,
+  "measure_not_reproduced": 752,
+  "duplicate_study": 3154,
+  "under_two_studies": 7727
+ },
+ "poolable": 9415,
+ "primary": {
+  "n": 5582,
+  "events": 276,
+  "reviews": 478,
+  "share": 0.0494,
+  "ci95": [
+   0.0382,
+   0.0614
+  ]
+ },
+ "shift_over_half_se": {
+  "n": 5582,
+  "events": 616,
+  "reviews": 478,
+  "share": 0.1104,
+  "ci95": [
+   0.0909,
+   0.1297
+  ]
+ },
+ "first_analysis_only": {
+  "n": 206,
+  "events": 9,
+  "reviews": 206,
+  "share": 0.0437,
+  "ci95": [
+   0.0194,
+   0.0728
+  ]
+ },
+ "fixed_effect": {
+  "n": 5582,
+  "events": 223,
+  "reviews": 478,
+  "share": 0.0399,
+  "ci95": [
+   0.0315,
+   0.0487
+  ]
+ },
+ "wald": {
+  "n": 5582,
+  "events": 262,
+  "reviews": 478,
+  "share": 0.0469,
+  "ci95": [
+   0.0362,
+   0.0579
+  ]
+ },
+ "analyses_that_lost_a_study": {
+  "n": 1587,
+  "events": 276,
+  "reviews": 253,
+  "share": 0.1739,
+  "ci95": [
+   0.1432,
+   0.213
+  ]
+ },
+ "unresolved_counted_absent": {
+  "n": 9415,
+  "events": 1499,
+  "reviews": 538,
+  "share": 0.1592,
+  "ci95": [
+   0.1288,
+   0.1937
+  ]
+ },
+ "unresolved_counted_present": {
+  "n": 9415,
+  "events": 344,
+  "reviews": 538,
+  "share": 0.0365,
+  "ci95": [
+   0.029,
+   0.0451
+  ]
+ },
+ "cardiology": {
+  "n": 791,
+  "events": 28,
+  "reviews": 64,
+  "share": 0.0354,
+  "ci95": [
+   0.0134,
+   0.0702
+  ]
+ },
+ "criterion_upper_bound_at_most_0.05": false
+}

@@ -31,3 +31,10 @@ def test_material_change():
     assert material_change((1.0, 0.1, 0.2), (0.1, 0.1, 0.2))
     assert not material_change((0.1, 0.1, 0.2), (-0.1, 0.1, 0.2))
     assert material_change((1.0, 0.1, 0.2), (-1.0, 0.1, 0.2))
+
+
+def test_reml_with_very_unequal_variances():
+    y, v = np.array([0.1, 2.0, -1.5]), np.array([1e-8, 4.0, 9.0])
+    got = tau2_reml(y, v)
+    grid = np.concatenate([[0], np.logspace(-10, 3, 20000)])
+    assert neg_restricted_loglik(got, y, v) <= min(neg_restricted_loglik(t, y, v) for t in grid) + 1e-6

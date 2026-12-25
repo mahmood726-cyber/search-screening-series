@@ -1,0 +1,28 @@
+{
+ "absent_studies": 1403,
+ "references_with_parsable_citation": 1239,
+ "found_by_citation_matcher": 17,
+ "studies_recovered": 17,
+ "absent_by_reference_type": {
+  "conference or abstract": {
+   "studies": 306,
+   "recovered": 14
+  },
+  "journal-style or other": {
+   "studies": 982,
+   "recovered": 3
+  },
+  "thesis, report or web": {
+   "studies": 78,
+   "recovered": 0
+  },
+  "registry entry": {
+   "studies": 29,
+   "recovered": 0
+  },
+  "unpublished or personal": {
+   "studies": 8,
+   "recovered": 0
+  }
+ }
+}

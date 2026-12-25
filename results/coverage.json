@@ -1,0 +1,267 @@
+{
+ "primary": {
+  "n": 10760,
+  "events": 9357,
+  "reviews": 570,
+  "share": 0.8696,
+  "ci95": [
+   0.8494,
+   0.8863
+  ]
+ },
+ "without_nct_label_rule": {
+  "n": 10657,
+  "events": 9254,
+  "reviews": 566,
+  "share": 0.8683,
+  "ci95": [
+   0.8488,
+   0.8849
+  ]
+ },
+ "pubmed_alone": {
+  "n": 10760,
+  "events": 9249,
+  "reviews": 570,
+  "share": 0.8596,
+  "ci95": [
+   0.8409,
+   0.8766
+  ]
+ },
+ "registry_increment": {
+  "n": 10760,
+  "events": 108,
+  "reviews": 570,
+  "share": 0.01,
+  "ci95": [
+   0.0065,
+   0.0145
+  ]
+ },
+ "unresolved_counted_absent": {
+  "n": 12623,
+  "events": 9357,
+  "reviews": 590,
+  "share": 0.7413,
+  "ci95": [
+   0.7108,
+   0.7693
+  ]
+ },
+ "unresolved_counted_present": {
+  "n": 12623,
+  "events": 11220,
+  "reviews": 590,
+  "share": 0.8889,
+  "ci95": [
+   0.8728,
+   0.9035
+  ]
+ },
+ "cardiology": {
+  "n": 1607,
+  "events": 1381,
+  "reviews": 77,
+  "share": 0.8594,
+  "ci95": [
+   0.7743,
+   0.922
+  ]
+ },
+ "by_decade": {
+  "1900s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "1910s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "1920s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "1940s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "1950s": {
+   "n": 14,
+   "events": 14,
+   "reviews": 6,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "1960s": {
+   "n": 24,
+   "events": 19,
+   "reviews": 12,
+   "share": 0.7917,
+   "ci95": [
+    0.6538,
+    0.9444
+   ]
+  },
+  "1970s": {
+   "n": 73,
+   "events": 62,
+   "reviews": 41,
+   "share": 0.8493,
+   "ci95": [
+    0.7297,
+    0.9412
+   ]
+  },
+  "1980s": {
+   "n": 335,
+   "events": 290,
+   "reviews": 128,
+   "share": 0.8657,
+   "ci95": [
+    0.8137,
+    0.9102
+   ]
+  },
+  "1990s": {
+   "n": 1024,
+   "events": 901,
+   "reviews": 258,
+   "share": 0.8799,
+   "ci95": [
+    0.856,
+    0.9012
+   ]
+  },
+  "2000s": {
+   "n": 2502,
+   "events": 2234,
+   "reviews": 399,
+   "share": 0.8929,
+   "ci95": [
+    0.8679,
+    0.9139
+   ]
+  },
+  "2010s": {
+   "n": 4517,
+   "events": 3871,
+   "reviews": 506,
+   "share": 0.857,
+   "ci95": [
+    0.8303,
+    0.879
+   ]
+  },
+  "2020s": {
+   "n": 2178,
+   "events": 1873,
+   "reviews": 406,
+   "share": 0.86,
+   "ci95": [
+    0.835,
+    0.883
+   ]
+  },
+  "2030s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "2040s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "2050s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "2060s": {
+   "n": 3,
+   "events": 3,
+   "reviews": 3,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "2070s": {
+   "n": 2,
+   "events": 2,
+   "reviews": 2,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "2080s": {
+   "n": 1,
+   "events": 1,
+   "reviews": 1,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "none": {
+   "n": 80,
+   "events": 80,
+   "reviews": 37,
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "criterion_lower_bound_at_least_0.95": false,
+ "cardiology_reviews": 81,
+ "registry_records_in_snapshot": 616515
+}

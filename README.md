@@ -8,8 +8,8 @@ No study here is finished or peer reviewed. Status of each protocol:
 | # | Question | Protocol status |
 |---|---|---|
 | 1 | Can published search strategies be rerun? | retrospective (results seen) |
-| 2 | Are included studies findable in PubMed or ClinicalTrials.gov? | **frozen v1** |
-| 3 | Do conclusions change without the other studies? | **frozen v1** |
+| 2 | Are included studies findable in PubMed or ClinicalTrials.gov? | frozen v1; unchecked draft in papers/ |
+| 3 | Do conclusions change without the other studies? | frozen v1; unchecked draft in papers/ |
 | 4 | What are the studies found only elsewhere? | outline |
 | 5 | What does title/abstract screening discard? | outline |
 | 6 | Is the outcome reported in the abstract? | **thresholds frozen**; procedure to be added |

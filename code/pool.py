@@ -1,25 +1,26 @@
 """Random-effects pooling as frozen in protocols/03-conclusions.md."""
 import numpy as np
-from scipy import stats
+from scipy import optimize, stats
+
+
+def neg_restricted_loglik(t, y, v):
+    w = 1 / (v + t)
+    mu = np.sum(w * y) / w.sum()
+    return 0.5 * (np.sum(np.log(v + t)) + np.log(w.sum()) + np.sum(w * (y - mu) ** 2))
 
 
 def tau2_reml(y, v):
-    """REML by Fisher scoring, started at the DerSimonian-Laird value."""
-    k = len(y)
-    w = 1 / v
-    q = np.sum(w * (y - np.sum(w * y) / w.sum()) ** 2)
-    t = max(0.0, (q - (k - 1)) / (w.sum() - np.sum(w ** 2) / w.sum()))
-    for _ in range(500):
-        w = 1 / (v + t)
-        r = y - np.sum(w * y) / w.sum()
-        tr_p = w.sum() - np.sum(w ** 2) / w.sum()
-        tr_pp = np.sum(w ** 2) - 2 * np.sum(w ** 3) / w.sum() + (np.sum(w ** 2) / w.sum()) ** 2
-        step = (np.sum((w * r) ** 2) - tr_p) / tr_pp
-        new = max(0.0, t + step)
-        if abs(new - t) < 1e-10:
-            return new
-        t = new
-    return t
+    """REML: direct minimisation of the restricted likelihood (grid, then bounded search around the best point)."""
+    hi = 10 * (np.var(y) + v.mean())
+    if not hi > 0:
+        return 0.0
+    grid = np.concatenate([[0.0], hi * np.logspace(-9, 0, 40)])
+    values = [neg_restricted_loglik(t, y, v) for t in grid]
+    j = int(np.argmin(values))
+    res = optimize.minimize_scalar(neg_restricted_loglik, args=(y, v), method="bounded",
+                                   bounds=(grid[max(j - 1, 0)], grid[min(j + 1, len(grid) - 1)]),
+                                   options={"xatol": 1e-12 * hi})
+    return float(res.x) if res.fun < values[j] else float(grid[j])
 
 
 def pool(y, v, hksj=True, fixed=False):
