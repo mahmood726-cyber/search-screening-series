@@ -35,3 +35,10 @@ pairs. Study 10 is reported as not answerable from these data.
 - Studies 2 and 3 were rerun. Study 3's estimates are unchanged; because the two analyses share one random stream,
   some bootstrap limits moved by up to 0.2 percentage points.
 - Draft percentages are now computed from counts (one had been rounded twice: 34.8% for 199/571, which is 34.9%).
+
+## 2026-12-26: reviews published 2021 or later (post hoc)
+
+Proposed after the results of studies 2 and 3 were known, both of which failed their criteria. Studies 2, 3 and 4
+will also be reported for Cochrane review versions published in 2021 or later, using the PubMed publication year.
+Recorded before any result of this restriction, or any study 4 result, had been seen. The frozen primary analyses
+stay primary; a criterion met only in this subgroup does not count as met.
