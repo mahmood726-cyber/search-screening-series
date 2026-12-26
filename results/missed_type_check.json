@@ -1,0 +1,8 @@
+{
+ "sampled": 60,
+ "judgeable": 57,
+ "agree": 51,
+ "read_by": "AI; not checked by a person",
+ "conference_abstracts_as_frozen": 296,
+ "conference_abstracts_with_fault_fixed": 274
+}

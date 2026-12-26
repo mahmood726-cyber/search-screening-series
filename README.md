@@ -10,7 +10,7 @@ No study here is finished or peer reviewed. Status of each protocol:
 | 1 | Can published search strategies be rerun? | retrospective (results seen) |
 | 2 | Are included studies findable in PubMed or ClinicalTrials.gov? | frozen v1; unchecked draft in papers/ |
 | 3 | Do conclusions change without the other studies? | frozen v1; unchecked draft in papers/ |
-| 4 | What is in neither source, and would another free source close the gap? | frozen v1; lookups running |
+| 4 | What is in neither source, and would another free source close the gap? | frozen v1; neither source closed the gap; unchecked draft in papers/ |
 | 5 | What does title/abstract screening discard? | outline |
 | 6 | Is the outcome reported in the abstract? | frozen; unchecked draft in papers/ |
 | 7 | AI full-text screening against dual abstract screening | outline |

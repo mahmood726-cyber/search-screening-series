@@ -1,0 +1,146 @@
+{
+ "absent_studies": 1403,
+ "absent_without_reference": 0,
+ "epmc": {
+  "coverage": {
+   "n": 10760,
+   "events": 9365,
+   "share": 0.8704,
+   "ci95": [
+    0.85,
+    0.8875
+   ]
+  },
+  "gap_closed": false,
+  "absent_studies_held": 8,
+  "positive_control": {
+   "n": 200,
+   "found": 172
+  }
+ },
+ "crossref": {
+  "coverage": {
+   "n": 10760,
+   "events": 9872,
+   "share": 0.9175,
+   "ci95": [
+    0.9009,
+    0.931
+   ]
+  },
+  "gap_closed": false,
+  "absent_studies_held": 515,
+  "positive_control": {
+   "n": 200,
+   "found": 159
+  }
+ },
+ "both": {
+  "coverage": {
+   "n": 10760,
+   "events": 9872,
+   "share": 0.9175,
+   "ci95": [
+    0.9007,
+    0.931
+   ]
+  },
+  "gap_closed": false,
+  "absent_studies_held": 515,
+  "positive_control": {
+   "n": 200,
+   "found": 182
+  }
+ },
+ "types": {
+  "journal article": {
+   "studies": 994,
+   "epmc": 5,
+   "crossref": 431,
+   "either": 431
+  },
+  "conference abstract": {
+   "studies": 296,
+   "epmc": 1,
+   "crossref": 67,
+   "either": 67
+  },
+  "thesis or dissertation": {
+   "studies": 51,
+   "epmc": 0,
+   "crossref": 0,
+   "either": 0
+  },
+  "report, book or web page": {
+   "studies": 13,
+   "epmc": 0,
+   "crossref": 2,
+   "either": 2
+  },
+  "other trial registry": {
+   "studies": 1,
+   "epmc": 0,
+   "crossref": 0,
+   "either": 0
+  },
+  "unpublished or personal": {
+   "studies": 6,
+   "epmc": 0,
+   "crossref": 0,
+   "either": 0
+  },
+  "other": {
+   "studies": 42,
+   "epmc": 2,
+   "crossref": 15,
+   "either": 15
+  }
+ },
+ "size": {
+  "reviews": 332,
+  "median_ratio_absent_to_present": 0.829,
+  "ci95": [
+   0.764,
+   0.878
+  ],
+  "absent_smaller_than_review_median_present": {
+   "n": 1388,
+   "events": 811,
+   "share": 0.5843,
+   "ci95": [
+    0.5331,
+    0.6324
+   ]
+  }
+ },
+ "decade": {
+  "1960s": {
+   "absent": 5,
+   "resolved": 24
+  },
+  "1970s": {
+   "absent": 11,
+   "resolved": 72
+  },
+  "1980s": {
+   "absent": 45,
+   "resolved": 333
+  },
+  "1990s": {
+   "absent": 123,
+   "resolved": 1023
+  },
+  "2000s": {
+   "absent": 268,
+   "resolved": 2502
+  },
+  "2010s": {
+   "absent": 646,
+   "resolved": 4518
+  },
+  "2020s": {
+   "absent": 305,
+   "resolved": 2176
+  }
+ }
+}

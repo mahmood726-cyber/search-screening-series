@@ -42,3 +42,11 @@ Proposed after the results of studies 2 and 3 were known, both of which failed t
 will also be reported for Cochrane review versions published in 2021 or later, using the PubMed publication year.
 Recorded before any result of this restriction, or any study 4 result, had been seen. The frozen primary analyses
 stay primary; a criterion met only in this subgroup does not count as met.
+
+## 2026-12-26: study 4, after its results were seen
+
+- The type rule for conference abstracts matched "suppl" inside words such as "supplements". Results are reported as
+  frozen, with the corrected count beside them.
+- An allowance for title-search misses was added as a rough post hoc figure.
+- The lookup script was changed after the protocol was frozen, during the run: Europe PMC first, and only title and
+  date requested from Crossref. The matching rule did not change.
