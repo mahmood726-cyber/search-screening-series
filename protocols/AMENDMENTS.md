@@ -23,3 +23,15 @@
 - Cardiology subgroup: fixed by keyword match on review titles (the pattern is CARDIO in code/presence.py):
   heart, cardi, coronary, myocardial, angina, hypertens, blood pressure, stroke, atrial, arrhythm, vascular, arter,
   aneurysm, thrombo, embol, lipid, cholesterol, statin.
+
+## 2026-12-26, study 10 version 2: stopped at its accuracy check
+The position rule added 734 pairs. Of 100 checked (one AI reading), 67 were the same study, 25 different and 8 could not
+be told: 73% of judgeable pairs, below the 90% the protocol required. No recovery figure was computed for the added
+pairs. Study 10 is reported as not answerable from these data.
+
+## 2026-12-26, faults fixed after results
+- Study 2's by-decade table read digits inside registry numbers as years (decades up to "2080s"). It now uses the
+  label's year. The primary result and criterion are unchanged.
+- Studies 2 and 3 were rerun. Study 3's estimates are unchanged; because the two analyses share one random stream,
+  some bootstrap limits moved by up to 0.2 percentage points.
+- Draft percentages are now computed from counts (one had been rounded twice: 34.8% for 199/571, which is 34.9%).

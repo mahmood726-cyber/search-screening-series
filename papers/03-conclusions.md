@@ -8,9 +8,9 @@ DRAFT. Not peer reviewed. Study-to-reference matching not yet checked by a perso
 removing studies not found in PubMed or a linked registration. A material change was loss of all studies, a change in
 whether the 95% interval excluded no effect, or a change of direction while either interval excluded it. Removal was to
 be called harmless only if the upper 95% bound on the share with material change was at most 5%.
-**Results:** Of 5,582 analyses with every study resolved, 4.9% (95% CI 3.8 to 6.1) changed materially. Among the
-1,587 that lost at least one study, 17.4% (95% CI 14.3 to 21.3) did. The
-estimate moved by more than half its original standard error in 11.0% (95% CI 9.1 to 13.0).
+**Results:** Of 5,582 analyses with every study resolved, 4.9% (95% CI 3.9 to 6.1) changed materially. Among the
+1,587 that lost at least one study, 17.4% (95% CI 14.3 to 21.2) did. The
+estimate moved by more than half its original standard error in 11.0% (95% CI 9.2 to 12.9).
 **Conclusions:** The prespecified criterion was not met, although the point estimate was below 5%.
 
 ## Introduction
@@ -26,13 +26,13 @@ per-study values. Of 21,048 analyses, 752 had no reproducible measure,
 ## Results
 | Analysis | Material change | Analyses |
 |---|---|---|
-| Primary | 4.9% (95% CI 3.8 to 6.1) | 5,582 |
+| Primary | 4.9% (95% CI 3.9 to 6.1) | 5,582 |
 | First-listed analysis of each review | 4.4% (95% CI 1.9 to 7.3) | 206 |
-| Fixed effect | 4.0% (95% CI 3.1 to 4.9) | 5,582 |
+| Fixed effect | 4.0% (95% CI 3.2 to 4.9) | 5,582 |
 | Wald interval | 4.7% (95% CI 3.6 to 5.8) | 5,582 |
-| Cardiovascular reviews | 3.5% (95% CI 1.3 to 7.0) | 791 |
+| Cardiovascular reviews | 3.5% (95% CI 1.3 to 6.8) | 791 |
 | Unresolved studies counted present | 3.6% (95% CI 2.9 to 4.5) | 9,415 |
-| Unresolved studies counted absent | 15.9% (95% CI 12.8 to 19.3) | 9,415 |
+| Unresolved studies counted absent | 15.9% (95% CI 12.8 to 19.2) | 9,415 |
 
 The pooling solver was replaced after the first run because it fitted worse than direct optimisation in some analyses;
 the primary result was unchanged.

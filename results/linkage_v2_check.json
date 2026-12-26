@@ -1,0 +1,12 @@
+{
+ "added_pairs": 734,
+ "v1_pairs": 52,
+ "sampled": 100,
+ "same_study": 67,
+ "different": 25,
+ "cannot_tell": 8,
+ "share_same_of_judgeable": 0.7283,
+ "gate": 0.9,
+ "gate_passed": false,
+ "reader": "AI, one reading, titles and citations"
+}

@@ -5,7 +5,7 @@ J = lambda n: json.load(open(f"results/{n}.json", encoding="utf-8"))
 c, k, m, a, f, t = (J(n) for n in ("coverage", "conclusions", "matching", "absent_check", "fuzzy_check",
                                   "title_search_control"))
 pc = lambda x: f"{100 * x:.1f}%"
-ci = lambda d: f"{pc(d['share'])} (95% CI {100 * d['ci95'][0]:.1f} to {100 * d['ci95'][1]:.1f})"
+ci = lambda d: f"{pc(d['events'] / d['n'])} (95% CI {100 * d['ci95'][0]:.1f} to {100 * d['ci95'][1]:.1f})"
 frac = lambda d: f"{d['events']:,} of {d['n']:,}"
 e = k["eligibility"]
 types = "; ".join(f"{g} {v['studies']}" for g, v in sorted(a["absent_by_reference_type"].items(),

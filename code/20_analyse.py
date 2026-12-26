@@ -3,6 +3,7 @@ import json
 import numpy as np
 import pyreadr
 from effects import identify
+from match import label_parts
 from pool import pool, material_change
 from presence import load, CARDIO, NCT
 
@@ -44,9 +45,8 @@ every = lambda cd, label: True
 
 
 def decade(label):
-    import re
-    m = re.search(r"(19|20)\d\d", label)
-    return f"{m.group(0)[:3]}0s" if m else "none"
+    p = label_parts(label)  # not any four digits: registry numbers are not years
+    return f"{p[1] // 10 * 10}s" if p else "none"
 
 
 two = {
