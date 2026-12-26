@@ -47,7 +47,7 @@ def in_epmc(title, year, doi):
 def in_crossref(title, year, doi):
     if doi and get(f"{CROSSREF}/{urllib.parse.quote(doi)}"):
         return True
-    res = get(CROSSREF + "?" + urllib.parse.urlencode({"query.bibliographic": f"{title} {year}", "rows": 10}))
+    res = get(CROSSREF + "?" + urllib.parse.urlencode({"query.bibliographic": f"{title} {year}", "rows": 10, "select": "title,issued"}))
     for r in (res or {}).get("message", {}).get("items", []):
         found = (r.get("issued", {}).get("date-parts") or [[None]])[0][0]
         if same(" ".join(r.get("title") or []), found, title, year):
@@ -80,18 +80,20 @@ if __name__ == "__main__":
         done = {(r["key"], r["source"]) for r in map(json.loads, open(CACHE, encoding="utf-8"))}
     print("references", len(todo), "lookups done", len(done), flush=True)
     with open(CACHE, "a", encoding="utf-8") as out:
-        for n, (key, (text, doi)) in enumerate(todo.items()):
-            title, year = title_of(text), ref_parts(text)[1]
-            usable = bool(len(norm(title)) >= 20 and year)
-            doi = doi or next(iter(re.findall(r"\b10\.\d{4,9}/[^\s\]\"<>]+", text)), None) \
-                if not key.startswith("control:") else None
-            doi = doi.rstrip(".;,)") if doi else None
-            for source, search in (("epmc", in_epmc), ("crossref", in_crossref)):
+        for source, search in (("epmc", in_epmc), ("crossref", in_crossref)):  # the fast source first
+            for n, (key, (text, doi)) in enumerate(todo.items()):
                 if (key, source) in done:
                     continue
+                title, year = title_of(text), ref_parts(text)[1]
+                usable = bool(len(norm(title)) >= 20 and year)
+                if key.startswith("control:"):
+                    doi = None
+                else:
+                    doi = doi or next(iter(re.findall(r"\b10\.\d{4,9}/[^\s\]\"<>]+", text)), None)
+                    doi = doi.rstrip(".;,)") if doi else None
                 found = search(title, year, doi) if usable or (doi and source == "crossref") else False
                 out.write(json.dumps({"key": key, "source": source, "found": found, "searched": usable}) + "\n")
                 out.flush()
-            if n % 100 == 0:
-                print(n, flush=True)
+                if n % 200 == 0:
+                    print(source, n, flush=True)
     print("finished", flush=True)
