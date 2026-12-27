@@ -23,5 +23,7 @@ No study here is finished or peer reviewed. Status of each protocol:
 
 Study 12a (post hoc): one round of citation chasing did not reach 95% coverage; see the study 4 draft.
 
+Merged manuscript (studies 2, 3, 4, 12a), unchecked: `papers/flagship-free-sources.md`.
+
 Changes after freezing go in `protocols/AMENDMENTS.md`, dated, with the reason and whether results had been seen.
 Review data are not redistributed here.
