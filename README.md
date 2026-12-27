@@ -27,3 +27,5 @@ Merged manuscript (studies 2, 3, 4, 12a), unchecked: `papers/flagship-free-sourc
 
 Changes after freezing go in `protocols/AMENDMENTS.md`, dated, with the reason and whether results had been seen.
 Review data are not redistributed here.
+
+- 12b (OpenAlex, post hoc): protocols/12b-openalex.md, frozen before any study was looked up.
