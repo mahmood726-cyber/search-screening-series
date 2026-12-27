@@ -1,0 +1,87 @@
+{
+ "coverage": {
+  "n": 10760,
+  "events": 9603,
+  "share": 0.8925,
+  "ci95": [
+   0.8734,
+   0.9079
+  ]
+ },
+ "criterion_met": false,
+ "missing_found": {
+  "n": 1403,
+  "events": 246,
+  "share": 0.1753,
+  "ci95": [
+   0.1475,
+   0.2051
+  ]
+ },
+ "found_backward": {
+  "n": 1403,
+  "events": 137,
+  "share": 0.0976,
+  "ci95": [
+   0.0775,
+   0.1206
+  ]
+ },
+ "found_forward": {
+  "n": 1403,
+  "events": 135,
+  "share": 0.0962,
+  "ci95": [
+   0.0761,
+   0.1192
+  ]
+ },
+ "positive_control": {
+  "n": 7275,
+  "events": 5686,
+  "share": 0.7816,
+  "ci95": [
+   0.7575,
+   0.8033
+  ]
+ },
+ "types": {
+  "conference abstract": {
+   "missing": 274,
+   "found": 18
+  },
+  "journal article": {
+   "missing": 1009,
+   "found": 213
+  },
+  "other": {
+   "missing": 43,
+   "found": 11
+  },
+  "other trial registry": {
+   "missing": 1,
+   "found": 0
+  },
+  "report, book or web page": {
+   "missing": 16,
+   "found": 0
+  },
+  "thesis or dissertation": {
+   "missing": 54,
+   "found": 4
+  },
+  "unpublished or personal": {
+   "missing": 6,
+   "found": 0
+  }
+ },
+ "records_per_review": {
+  "reviews": 338,
+  "median": 1297.0,
+  "quartiles": [
+   642.5,
+   2462.75
+  ]
+ },
+ "missing_in_reviews_without_seeds": 2
+}

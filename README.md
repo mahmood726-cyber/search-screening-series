@@ -21,5 +21,7 @@ No study here is finished or peer reviewed. Status of each protocol:
 | 12 | Narrow search plus full text against conventional | **thresholds frozen**; procedure to be added |
 | 13 | What should replace current guidance? | written after 1-12 |
 
+Study 12a (post hoc): one round of citation chasing did not reach 95% coverage; see the study 4 draft.
+
 Changes after freezing go in `protocols/AMENDMENTS.md`, dated, with the reason and whether results had been seen.
 Review data are not redistributed here.

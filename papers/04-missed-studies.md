@@ -52,6 +52,12 @@ The table shows the rules as frozen. Trial registry records were also often clas
 control references. Dividing the number of missing studies found by that share gives coverage of about
 92.2%, still below 95%.
 
+**Follow-up: one round of citation chasing (post hoc, own published protocol).** Seeds were every study PubMed
+holds, so this is the best case for a narrow search. Reference lists and citing articles found
+17.5% (95% CI 14.8 to 20.5) of the missing studies. Coverage became 89.2% (95% CI 87.3 to 90.8), short of the 95% bar. In a
+positive control, the same method found 78.2% (95% CI 75.8 to 80.3) of PubMed-held studies. It returned a median of
+1,297 records per review (an upper estimate, because one record can be counted twice).
+
 ## Discussion
 Europe PMC added almost nothing. Crossref added more but left a gap. By the rules, most missing studies were journal
 articles rather than unpublished work. A source holding a record does not mean a topic search would retrieve it, and

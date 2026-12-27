@@ -12,6 +12,7 @@ names = ["journal article", "conference abstract", "thesis or dissertation", "re
 table = "\n".join(f"| {n} | {v['studies']:,} ({pc(v['studies'], A)}) | {v['epmc']} | {v['crossref']} |"
                   for n, v in ((n, m["types"][n]) for n in names))
 allowance = lambda s: pc(c["primary"]["events"] + min(A, b["absent_studies_held"] / s), c["primary"]["n"])
+h = J("chasing")
 control = b["positive_control"]["found"] / b["positive_control"]["n"]
 
 open("papers/04-missed-studies.md", "w", encoding="utf-8").write(f"""# Studies in Cochrane reviews that PubMed and ClinicalTrials.gov do not hold: does a third free source find them?
@@ -61,6 +62,12 @@ The table shows the rules as frozen. Trial registry records were also often clas
 **Allowance for search misses (post hoc, rough).** The two title searches together found {pc(control, 1)} of the
 control references. Dividing the number of missing studies found by that share gives coverage of about
 {allowance(control)}, still below 95%.
+
+**Follow-up: one round of citation chasing (post hoc, own published protocol).** Seeds were every study PubMed
+holds, so this is the best case for a narrow search. Reference lists and citing articles found
+{ci(h['missing_found'])} of the missing studies. Coverage became {ci(h['coverage'])}, short of the 95% bar. In a
+positive control, the same method found {ci(h['positive_control'])} of PubMed-held studies. It returned a median of
+{h['records_per_review']['median']:,.0f} records per review (an upper estimate, because one record can be counted twice).
 
 ## Discussion
 Europe PMC added almost nothing. Crossref added more but left a gap. By the rules, most missing studies were journal

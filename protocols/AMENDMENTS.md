@@ -50,3 +50,8 @@ stay primary; a criterion met only in this subgroup does not count as met.
 - An allowance for title-search misses was added as a rough post hoc figure.
 - The lookup script was changed after the protocol was frozen, during the run: Europe PMC first, and only title and
   date requested from Crossref. The matching rule did not change.
+
+## 2026-12-27: study 12a, after its results were seen
+
+The criterion was not met. The count of records per review treats a record identified by PubMed ID in one service and
+by DOI in another as two, so it is an upper estimate.
